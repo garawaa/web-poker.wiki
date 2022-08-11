@@ -1,5 +1,3 @@
-# Configure Frontend
-alexander171294 edited this page on May 30, 2019 · 6 revisions
 ### Frontend Angular:
 
 We work with Visual Studio Code (its free, you can download from https://code.visualstudio.com/). Initially the angular project is in frontend/webclient, open it in vscode.
