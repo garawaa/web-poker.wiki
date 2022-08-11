@@ -11,35 +11,44 @@ This service, expose an api to frontend login/signup/lobby and security protocol
 In multi-instance mode we suggest you disable flyway migration once the database is created.
 
 ### Ports
+
 Name	Port	Reason
 RestApi	8083	Exposing rest api
-Parameters
-Name	Default value	Values	Description
-SERVER_PORT	8083		The port used by backend
-LOGGING_LEVEL	WARN	log4j levels	Output logging level
-FLYWAY	true	true, false	Autogenerate database using migration scripts
-SMTP	smtp.gmail.com		Smtp server for mails
-EMAIL	web.poker@tandilserver.com		Email account
+
+### Parameters
+
+Name	 Default value	Values	Description
+SERVER_  PORT	8083		The port used by backend
+LOGGING_ LEVEL	WARN	log4j levels	Output logging level
+FLYWAY	 true	true, false	Autogenerate database using migration scripts
+SMTP	 smtp.gmail.com		Smtp server for mails
+EMAIL	 web.poker@tandilserver.com		Email account
 EMAIL_PASSWORD	your password		Email password
 DB_URL	jdbc:mysql://127.0.0.1:3307/poker?autoReconnect=true	JDBC Connection URL	Database location
 DB_USERNAME	root		The user of database
 DB_PASSWORD	321654987		The password of database
 CORS	http://localhost:4200		Allowed frontend domain
+
 In the future we move the parameters in bold font to Docker Secrets.
 
 ### Example
-docker run --name apiServer --env DB_URL="jdbc:mysql://192.168.1.189:3307/poker?autoReconnect=true&useSSL=false" -p 8083:8083 -it alexander171294/web-poker-api:latest
+`docker run --name apiServer --env DB_URL="jdbc:mysql://192.168.1.189:3307/poker?autoReconnect=true&useSSL=false" -p 8083:8083 -it alexander171294/web-poker-api:latest`
 
 https://hub.docker.com/repository/docker/alexander171294/web-poker-api
 
-Orchestrator
+### Orchestrator
+
 This service is for registry and handle room servers.
 
 ### Ports
 Name	Port	Reason
+
 HTTP	8082	Exposing Http services
+
 HTTP	8045	Exposing Socket services
-Parameters
+
+### Parameters
+
 Name	Default value	Values	Description
 SERVER_PORT	8082		The port used by backend for expose http endpoints
 LOGGING_LEVEL	log4j levels		Output logging level
@@ -49,6 +58,7 @@ ORCHESTRATOR_LISTEN_PORT	8045		Port of socket listen.
 DB_URL	jdbc:mysql://127.0.0.1:3307/poker?autoReconnect=true		JDBC Database url connection
 DB_USERNAME	root		username of database
 DB_PASSWORD	321654987		password of database
+
 In the future we move the parameters in bold font to Docker Secrets.
 
 ### Example
