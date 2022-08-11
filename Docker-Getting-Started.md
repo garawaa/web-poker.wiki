@@ -1,5 +1,3 @@
-# Docker Getting Started
-alexander171294 edited this page on Jun 3 · 25 revisions
 WARNING the current image is in Alpha version, wich means it isn't prepared for production environment, we suggest you wait for beta release, the current version is fulled by bugs and feature pendings.
 
 ### Backend
