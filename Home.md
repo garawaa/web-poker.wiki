@@ -1,5 +1,3 @@
-# Home
-
 ### Introduction
 
 Welcome to the web-poker wiki!
